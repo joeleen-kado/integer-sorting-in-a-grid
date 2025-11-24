@@ -1,0 +1,56 @@
+html, body {
+    height: 100%;
+    width: 100%
+}
+
+    body {
+        margin: 0;
+        /* padding:0; */
+        display: grid;
+        grid-template-columns: 
+            [ln0_y] 100% 
+            [ln1_y] 
+        ;
+        grid-template-rows: 
+            [ln0_x] 1fr 
+            [ln1_x] 1fr 
+            [ln2_x] 1fr 
+            [ln3_x] 1fr 
+            [ln4_x] 1fr 
+            [ln5_x] 1fr 
+            [ln6_x]
+        ;
+        grid-template-areas: 
+            'row1' 
+            'row2'
+            'row3'
+            'row4'
+            'row5'
+            'row6'
+        ;
+}
+
+.row1, .row2, .row3, .row4, .row5, .row6 {
+    width: 100px;
+}
+.row1 {
+    grid-area: row1;
+}
+.row2 {
+    grid-area: row2;
+}
+
+.row3 {
+    grid-area: row3;
+}
+.row4 {
+    grid-area: row4;
+
+}
+    .row5 {
+        grid-area: row5;
+
+    }
+    .row6 {
+        grid-area: row6;
+    }
