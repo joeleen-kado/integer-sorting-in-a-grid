@@ -1,0 +1,23 @@
+{
+  "name": "integer-sorting-in-a-grid",
+  "version": "0.0.0",
+  "description": "Sort a collection of integers descendingly; top to bottom, and left to right.",
+  "main": "client.js",
+  "scripts": {
+    "test": "test",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joeleen-kado/integer-sorting-in-a-grid.git"
+  },
+  "author": "Joeleen Kado",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joeleen-kado/integer-sorting-in-a-grid/issues"
+  },
+  "homepage": "https://github.com/joeleen-kado/integer-sorting-in-a-grid#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
