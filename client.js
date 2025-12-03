@@ -28,50 +28,41 @@ const currentRow = [];
 //  sortedRows[sortedRows.length() - 1]
 discRow = [8];
 const nextRow = [];
-const discontinueSwitch = false;
+const discontinueCount = 0;
        
 function findRow (number) {///////////
-    if (sortedRows.length < 5) {
-        sortedRows.push([]);
+    if(sortedRows.length > 5) {return console.log('not possible.')}
+
+
+    sortedRows.push([]);
+
+    if ( discontinueCount == 0) {
         currentRow = sortedRows[sortedRows.length() - 1];
         currentRow.push(number)
-        // return console.log('NOT POSSIBLE');
+    } 
+    else {
+        // currentRow = sortedRows.pop();
+        currentRow = sortedRows[sortedRows.length() - (discontinueCount)];
+        currentRow.push(number);    
     }
-    
-    
-    // fillRow(descNumbers.shift(), currentRow);
-    // if (discrow.length > 0) {
-    //     discRow = sortedrows;
-    // }
-            // if (discRow.length() > 0) {currentRow = discRow}
-
-    // fillRow(descNumbers.shift(), discRow)
-    function fillRow(discontinueStatus, row) 
-    {
-        if (!discontinueSwitch) {
-            if (row.length > 5) {
-            findRow(number)
-            } 
-
-
-            if (number < row[row.length() - 1] || row[row.length() - 1] == undefined) {
+        function fillRow(array, row) {
+        if (row.length > 5) {
+            discontinueCount --;
+            findRow(descendingArray.shift());
+        } 
+        if (number < row[row.length() - 1] || row[row.length() - 1] == undefined) {
             // findRow(number);
             currentRow.push(number);
-             fillRow(descNumbers.shift(), currentRow)
+             fillRow(descendingArray, currentRow)
         } 
         else { 
-
-!discontinueSwitch;
+            discontinueCount ++;            
             findRow(number);
-            // return findrow(nextRow);/////////
         }  /////     
 
-            fillRow(descNumbers.shift(), row)     
+        fillRow(descNumbers.shift(), row)     
     }
-    // fillRow(descNumbers.pop()); 
-    fillRow(discontinueSwitch, currentRow);
-    // fillRow(descNumbers.shift, discRow);
-
+    fillRow(descendingArray, currentRow);
 }
 // const rows = [];
 // const chunkSize = 6;
